@@ -9,7 +9,7 @@ This course takes Computer Science undergraduates from vectors and matrices to d
 
 Each week has one 90-minute lecture and one assignment of about 4 hours, done outside class. The final project needs about 10 further hours per student. Linear algebra takes about 3.7 of the 15 lecture hours, most of it in weeks 1–3.
 
-**Prerequisites:** Python (functions, lists, loops) and school-level trigonometry. No prior linear algebra or physics is needed. Before week 1, students complete a 2-hour worksheet on complex numbers, matrix multiplication and basic NumPy.
+**Prerequisites:** Python (functions, lists, loops) and school-level trigonometry. No prior linear algebra or physics is needed.
 
 By the end of week 10, students can:
 
