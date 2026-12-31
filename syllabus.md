@@ -108,7 +108,7 @@ Assignments mix hand calculation, NumPy and Qiskit. The minutes below add up to 
 | --- | --- | --- |
 | Assignments A1–A9, best 8 count | 40% | Steady practice in maths and Qiskit |
 | 45-minute written quiz in week 6 on weeks 1–5, outside lecture time | 20% | Hand calculation and circuit tracing, without a computer |
-| Final project, in pairs | 40% | Designing, implementing and evaluating an algorithm |
+| Final project | 40% | Designing, implementing and evaluating an algorithm |
 
 Project milestones:
 
