@@ -21,7 +21,7 @@ By the end of week 10, students can:
 
 ## Schedule
 
-| Week | Linear algebra taught | Quantum topic | Assignment |
+| Week | Linear algebra | Quantum topic | Assignment |
 | --- | --- | --- | --- |
 | 1 | Complex numbers, vectors, inner product, orthonormal bases | Qubits and measurement | A1: One-qubit simulator in NumPy |
 | 2 | Matrix multiplication, conjugate transpose, unitary matrices | Gates, phase, interference | A2: Gates and interference |
