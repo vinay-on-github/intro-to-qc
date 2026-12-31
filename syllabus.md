@@ -116,15 +116,15 @@ Project milestones:
 2. **Week 8:** submit a one-page design with the oracle or cost function, qubit estimate and test plan
 3. **One week after the last lecture:** submit code
 
-Suitable projects:
+Sample projects:
 
 - Grover search for graph colouring on 3–4 nodes
-- Simon’s algorithm, which is not covered in lectures
+- Simon’s algorithm (not covered in lectures)
 - QAOA for Max-Cut on a weighted 5-node graph, comparing one and two layers
 - Quantum random walk on a cycle, compared with a classical walk
 - Quantum counting, which combines Grover with phase estimation
 
-Grade the project on a correct design (30%), working and tested code (30%), analysis of noise and resources (25%), and clear explanation (15%).
+Project graded on correct design (30%), working and tested code (30%), analysis of noise and resources (25%), and clear explanation (15%).
 
 ## Qiskit setup
 
