@@ -21,18 +21,18 @@ By the end of week 10, students can:
 
 ## Schedule
 
-| Week | Linear algebra taught | Minutes | Quantum topic | Assignment |
-| --- | --- | --- | --- | --- |
-| 1 | Complex numbers, vectors, inner product, orthonormal bases | 40 | Qubits and measurement | A1: One-qubit simulator in NumPy |
-| 2 | Matrix multiplication, conjugate transpose, unitary matrices | 40 | Gates, phase, interference | A2: Gates and interference |
-| 3 | Tensor (Kronecker) products | 35 | Multiple qubits, entanglement | A3: Bell and GHZ states, first hardware run |
-| 4 | Permutation matrices, projectors | 20 | Reversible circuits, oracles | A4: Majority oracle |
-| 5 | Eigenvalues and eigenvectors | 20 | Phase kickback, Deutsch-Jozsa, Bernstein-Vazirani | A5: Two oracle algorithms |
-| 6 | Reflections and rotations in a plane | 15 | Grover’s search | A6: Solve a small puzzle |
-| 7 | Roots of unity, change of basis | 20 | Quantum Fourier transform | A7: QFT from scratch |
-| 8 | Eigenvalues of a unitary as phases | 15 | Phase estimation, overview of Shor | A8: Phase estimation and factoring 15 |
-| 9 | Hermitian matrices, expectation values | 15 | QAOA for Max-Cut | A9: QAOA on a small graph |
-| 10 | None | 0 | Noise, hardware, algorithm design | Final project |
+| Week | Linear algebra taught | Quantum topic | Assignment |
+| --- | --- | --- | --- |
+| 1 | Complex numbers, vectors, inner product, orthonormal bases | Qubits and measurement | A1: One-qubit simulator in NumPy |
+| 2 | Matrix multiplication, conjugate transpose, unitary matrices | Gates, phase, interference | A2: Gates and interference |
+| 3 | Tensor (Kronecker) products | Multiple qubits, entanglement | A3: Bell and GHZ states, first hardware run |
+| 4 | Permutation matrices, projectors | Reversible circuits, oracles | A4: Majority oracle |
+| 5 | Eigenvalues and eigenvectors | Phase kickback, Deutsch-Jozsa, Bernstein-Vazirani | A5: Two oracle algorithms |
+| 6 | Reflections and rotations in a plane | Grover’s search | A6: Solve a small puzzle |
+| 7 | Roots of unity, change of basis | Quantum Fourier transform | A7: QFT from scratch |
+| 8 | Eigenvalues of a unitary as phases | Phase estimation, overview of Shor | A8: Phase estimation and factoring 15 |
+| 9 | Hermitian matrices, expectation values | QAOA for Max-Cut | A9: QAOA on a small graph |
+| 10 | None | Noise, hardware, algorithm design | Final project |
 
 ## Week-by-week plan
 
