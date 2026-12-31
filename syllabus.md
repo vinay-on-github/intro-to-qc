@@ -104,7 +104,7 @@ Assignments mix hand calculation, NumPy and Qiskit. The minutes below add up to 
 
 ## Assessment and final project
 
-| Component | Weight | What it tests |
+| Component | Weight | Objective |
 | --- | --- | --- |
 | Assignments A1–A9, best 8 count | 40% | Steady practice in maths and Qiskit |
 | 45-minute written quiz in week 6 on weeks 1–5, outside lecture time | 20% | Hand calculation and circuit tracing, without a computer |
@@ -112,9 +112,9 @@ Assignments mix hand calculation, NumPy and Qiskit. The minutes below add up to 
 
 Project milestones:
 
-1. **Week 6:** choose a partner and a problem
+1. **Week 6:** choose a problem
 2. **Week 8:** submit a one-page design with the oracle or cost function, qubit estimate and test plan
-3. **One week after the last lecture:** submit code, a 3-page report and a 5-minute recorded demo
+3. **One week after the last lecture:** submit code
 
 Suitable projects:
 
