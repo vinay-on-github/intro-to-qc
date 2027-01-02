@@ -32,7 +32,7 @@ By the end of week 10, students can:
 | 7 | Roots of unity, change of basis | Quantum Fourier transform | A7: QFT from scratch |
 | 8 | Eigenvalues of a unitary as phases | Phase estimation, overview of Shor | A8: Phase estimation and factoring 15 |
 | 9 | Hermitian matrices, expectation values | QAOA for Max-Cut | A9: QAOA on a small graph |
-| 10 | None | Noise, hardware, algorithm design | Final project |
+| 10 (Optional) | None | Noise, hardware, algorithm design | Final project |
 
 ## Week-by-week plan
 
