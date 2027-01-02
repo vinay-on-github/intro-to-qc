@@ -96,7 +96,7 @@ Assignments mix hand calculation, NumPy and Qiskit. The minutes below add up to 
 - **Assignment A9 (short):** run one-layer QAOA on a 4-node ring and compare it with brute force.
 - **Check value:** the best average cut with one layer is 3 of the 4 edges, while the true maximum is 4
 
-### Week 10: Hardware and algorithm design
+### Week 10 (Optional): Hardware and algorithm design
 
 - **Noise and hardware (45 min):** error sources, transpilation, circuit depth, error mitigation versus error correction
 - **Design workshop (45 min):** match a new problem to a known algorithm, estimate its cost, and decide whether quantum helps at all
